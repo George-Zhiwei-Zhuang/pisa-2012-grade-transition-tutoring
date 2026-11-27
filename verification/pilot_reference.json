@@ -1,0 +1,548 @@
+[
+  {
+    "table": "sample_flow",
+    "select": {
+      "system": "QCN",
+      "stage": "all_public_records"
+    },
+    "rounded_to": 0,
+    "expected": {
+      "n": 5177
+    }
+  },
+  {
+    "table": "sample_flow",
+    "select": {
+      "system": "QCN",
+      "stage": "forms_A_C"
+    },
+    "rounded_to": 0,
+    "expected": {
+      "n": 3447
+    }
+  },
+  {
+    "table": "sample_flow",
+    "select": {
+      "system": "QCN",
+      "stage": "valid_item_all_months"
+    },
+    "rounded_to": 0,
+    "expected": {
+      "n": 3418
+    }
+  },
+  {
+    "table": "sample_flow",
+    "select": {
+      "system": "QCN",
+      "stage": "valid_item_aug_sep"
+    },
+    "rounded_to": 0,
+    "expected": {
+      "n": 666
+    }
+  },
+  {
+    "table": "sample_flow",
+    "select": {
+      "system": "TAP",
+      "stage": "all_public_records"
+    },
+    "rounded_to": 0,
+    "expected": {
+      "n": 6046
+    }
+  },
+  {
+    "table": "sample_flow",
+    "select": {
+      "system": "TAP",
+      "stage": "forms_A_C"
+    },
+    "rounded_to": 0,
+    "expected": {
+      "n": 4035
+    }
+  },
+  {
+    "table": "sample_flow",
+    "select": {
+      "system": "TAP",
+      "stage": "valid_item_all_months"
+    },
+    "rounded_to": 0,
+    "expected": {
+      "n": 3916
+    }
+  },
+  {
+    "table": "sample_flow",
+    "select": {
+      "system": "TAP",
+      "stage": "valid_item_aug_sep"
+    },
+    "rounded_to": 0,
+    "expected": {
+      "n": 638
+    }
+  },
+  {
+    "table": "birth_month",
+    "select": {
+      "system": "QCN",
+      "month": 8
+    },
+    "rounded_to": 0,
+    "expected": {
+      "n": 342
+    }
+  },
+  {
+    "table": "birth_month",
+    "select": {
+      "system": "QCN",
+      "month": 9
+    },
+    "rounded_to": 0,
+    "expected": {
+      "n": 324
+    }
+  },
+  {
+    "table": "main_estimates",
+    "select": {
+      "system": "QCN",
+      "outcome": "upper",
+      "statistic": "first_stage"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "estimate": 63.99
+    }
+  },
+  {
+    "table": "main_estimates",
+    "select": {
+      "system": "QCN",
+      "outcome": "participation",
+      "statistic": "reduced_form"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "estimate": -22.47
+    }
+  },
+  {
+    "table": "main_estimates",
+    "select": {
+      "system": "QCN",
+      "outcome": "participation",
+      "statistic": "ols"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "estimate": -16.99
+    }
+  },
+  {
+    "table": "main_estimates",
+    "select": {
+      "system": "QCN",
+      "outcome": "participation",
+      "statistic": "wald_iv"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "estimate": -35.11,
+      "ci_low": -46.63,
+      "ci_high": -23.59
+    }
+  },
+  {
+    "table": "birth_month",
+    "select": {
+      "system": "TAP",
+      "month": 8
+    },
+    "rounded_to": 0,
+    "expected": {
+      "n": 328
+    }
+  },
+  {
+    "table": "birth_month",
+    "select": {
+      "system": "TAP",
+      "month": 9
+    },
+    "rounded_to": 0,
+    "expected": {
+      "n": 310
+    }
+  },
+  {
+    "table": "main_estimates",
+    "select": {
+      "system": "TAP",
+      "outcome": "upper",
+      "statistic": "first_stage"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "estimate": 86.34
+    }
+  },
+  {
+    "table": "main_estimates",
+    "select": {
+      "system": "TAP",
+      "outcome": "participation",
+      "statistic": "reduced_form"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "estimate": -8.23
+    }
+  },
+  {
+    "table": "main_estimates",
+    "select": {
+      "system": "TAP",
+      "outcome": "participation",
+      "statistic": "ols"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "estimate": -9.68
+    }
+  },
+  {
+    "table": "main_estimates",
+    "select": {
+      "system": "TAP",
+      "outcome": "participation",
+      "statistic": "wald_iv"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "estimate": -9.54,
+      "ci_low": -16.66,
+      "ci_high": -2.41
+    }
+  },
+  {
+    "table": "birth_month",
+    "select": {
+      "system": "QCN",
+      "month": 8
+    },
+    "rounded_to": 1,
+    "expected": {
+      "participation_pct": 36.4
+    }
+  },
+  {
+    "table": "birth_month",
+    "select": {
+      "system": "QCN",
+      "month": 9
+    },
+    "rounded_to": 1,
+    "expected": {
+      "participation_pct": 58.9
+    }
+  },
+  {
+    "table": "birth_month",
+    "select": {
+      "system": "TAP",
+      "month": 8
+    },
+    "rounded_to": 1,
+    "expected": {
+      "participation_pct": 23.4
+    }
+  },
+  {
+    "table": "birth_month",
+    "select": {
+      "system": "TAP",
+      "month": 9
+    },
+    "rounded_to": 1,
+    "expected": {
+      "participation_pct": 31.6
+    }
+  },
+  {
+    "table": "windows",
+    "select": {
+      "system": "QCN",
+      "months_each_side": 1,
+      "specification": "group_means"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "n": 666,
+      "wald_estimate_pp": -35.11,
+      "wald_se_pp": 5.88
+    }
+  },
+  {
+    "table": "windows",
+    "select": {
+      "system": "QCN",
+      "months_each_side": 2,
+      "specification": "group_means"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "n": 1243,
+      "wald_estimate_pp": -27.4,
+      "wald_se_pp": 4.35
+    }
+  },
+  {
+    "table": "windows",
+    "select": {
+      "system": "QCN",
+      "months_each_side": 2,
+      "specification": "separate_linear_slopes"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "n": 1243,
+      "wald_estimate_pp": -45.05,
+      "wald_se_pp": 10.5
+    }
+  },
+  {
+    "table": "windows",
+    "select": {
+      "system": "QCN",
+      "months_each_side": 3,
+      "specification": "group_means"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "n": 1827,
+      "wald_estimate_pp": -24.63,
+      "wald_se_pp": 3.64
+    }
+  },
+  {
+    "table": "windows",
+    "select": {
+      "system": "QCN",
+      "months_each_side": 3,
+      "specification": "separate_linear_slopes"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "n": 1827,
+      "wald_estimate_pp": -37.58,
+      "wald_se_pp": 7.83
+    }
+  },
+  {
+    "table": "windows",
+    "select": {
+      "system": "QCN",
+      "months_each_side": 4,
+      "specification": "group_means"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "n": 2383,
+      "wald_estimate_pp": -23.98,
+      "wald_se_pp": 2.88
+    }
+  },
+  {
+    "table": "windows",
+    "select": {
+      "system": "QCN",
+      "months_each_side": 4,
+      "specification": "separate_linear_slopes"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "n": 2383,
+      "wald_estimate_pp": -32.51,
+      "wald_se_pp": 6.9
+    }
+  },
+  {
+    "table": "windows",
+    "select": {
+      "system": "TAP",
+      "months_each_side": 1,
+      "specification": "group_means"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "n": 638,
+      "wald_estimate_pp": -9.54,
+      "wald_se_pp": 3.64
+    }
+  },
+  {
+    "table": "windows",
+    "select": {
+      "system": "TAP",
+      "months_each_side": 2,
+      "specification": "group_means"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "n": 1322,
+      "wald_estimate_pp": -8.92,
+      "wald_se_pp": 2.84
+    }
+  },
+  {
+    "table": "windows",
+    "select": {
+      "system": "TAP",
+      "months_each_side": 2,
+      "specification": "separate_linear_slopes"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "n": 1322,
+      "wald_estimate_pp": -10.26,
+      "wald_se_pp": 6.13
+    }
+  },
+  {
+    "table": "windows",
+    "select": {
+      "system": "TAP",
+      "months_each_side": 3,
+      "specification": "group_means"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "n": 1962,
+      "wald_estimate_pp": -6.72,
+      "wald_se_pp": 2.29
+    }
+  },
+  {
+    "table": "windows",
+    "select": {
+      "system": "TAP",
+      "months_each_side": 3,
+      "specification": "separate_linear_slopes"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "n": 1962,
+      "wald_estimate_pp": -12.57,
+      "wald_se_pp": 4.86
+    }
+  },
+  {
+    "table": "windows",
+    "select": {
+      "system": "TAP",
+      "months_each_side": 4,
+      "specification": "group_means"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "n": 2621,
+      "wald_estimate_pp": -4.38,
+      "wald_se_pp": 2.3
+    }
+  },
+  {
+    "table": "windows",
+    "select": {
+      "system": "TAP",
+      "months_each_side": 4,
+      "specification": "separate_linear_slopes"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "n": 2621,
+      "wald_estimate_pp": -13.29,
+      "wald_se_pp": 3.82
+    }
+  },
+  {
+    "table": "response_bounds",
+    "select": {
+      "system": "QCN"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "aug_response_pct": 99.38,
+      "sep_response_pct": 99.16,
+      "rf_min_pp": -23.04,
+      "rf_max_pp": -21.58
+    }
+  },
+  {
+    "table": "balance_placebos",
+    "select": {
+      "system": "QCN",
+      "check": "female"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "estimate": 0.48,
+      "se": 3.19
+    }
+  },
+  {
+    "table": "balance_placebos",
+    "select": {
+      "system": "QCN",
+      "check": "ESCS"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "estimate": -0.01,
+      "se": 0.07
+    }
+  },
+  {
+    "table": "response_bounds",
+    "select": {
+      "system": "TAP"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "aug_response_pct": 98.26,
+      "sep_response_pct": 95.1,
+      "rf_min_pp": -11.99,
+      "rf_max_pp": -5.35
+    }
+  },
+  {
+    "table": "balance_placebos",
+    "select": {
+      "system": "TAP",
+      "check": "female"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "estimate": 2.26,
+      "se": 4.05
+    }
+  },
+  {
+    "table": "balance_placebos",
+    "select": {
+      "system": "TAP",
+      "check": "ESCS"
+    },
+    "rounded_to": 2,
+    "expected": {
+      "estimate": 0.02,
+      "se": 0.07
+    }
+  }
+]

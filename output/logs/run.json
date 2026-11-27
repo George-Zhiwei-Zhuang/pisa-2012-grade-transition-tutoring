@@ -1,0 +1,19 @@
+{
+  "release": "1.2.0",
+  "input": "verified OECD archive and SAS layout",
+  "extract_uncompressed_sha256": "3967a1a0dc4de69b51ef2782229a5d6ca320f54bbae89dde2bda691c9acc64a9",
+  "public_source_rows_in_extract": 11223,
+  "duplicate_students": 0,
+  "reference_values_passed": 86,
+  "survey_replicates": 80,
+  "fay": 0.5,
+  "moment_equation_check": "passed for both outcomes, both systems, full and replicate weights",
+  "system_difference_check": "both Wald differences and standard errors match the interacted IV model with 160 one-system-at-a-time perturbations",
+  "python": "3.12.14",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "reportlab": "4.4.9"
+  }
+}

@@ -1,0 +1,11 @@
+system,stage,n,schools
+QCN,all_public_records,5177,155
+QCN,known_grade_and_month,5177,155
+QCN,forms_A_C,3447,155
+QCN,valid_item_all_months,3418,155
+QCN,valid_item_aug_sep,666,154
+TAP,all_public_records,6046,163
+TAP,known_grade_and_month,6046,163
+TAP,forms_A_C,4035,163
+TAP,valid_item_all_months,3916,163
+TAP,valid_item_aug_sep,638,159

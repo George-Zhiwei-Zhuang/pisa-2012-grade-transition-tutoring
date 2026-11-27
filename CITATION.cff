@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the replication package and the OECD PISA 2012 Database when using these materials."
+type: software
+title: "Parent-paid tutoring at the transition to upper secondary school: PISA 2012 replication"
+authors:
+  - name: "PISA 2012 Grade Transition and Tutoring Replication"
+version: "1.2.0"
+date-released: 2026-11-26
+keywords:
+  - PISA
+  - instrumental variables
+  - tutoring
+  - school entry
