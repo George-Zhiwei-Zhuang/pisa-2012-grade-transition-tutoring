@@ -1,0 +1,3 @@
+system,legacy_n,raw_n,matched_n,merge_coverage_pct,duplicate_raw_keys,duplicate_legacy_keys,unmatched_legacy_n,unmatched_raw_n
+QCN,5177,5177,5177,100.0,0,0,0,0
+TAP,6046,6046,6046,100.0,0,0,0,0

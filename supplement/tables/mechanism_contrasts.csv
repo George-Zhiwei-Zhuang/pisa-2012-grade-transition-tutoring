@@ -1,0 +1,16 @@
+comparison,system,outcome,contrast,estimate,se,ci_low,ci_high,p_nominal,p_holm_15,interval_type
+within_region_RF,QCN,commercial,QCN:commercial:Aug-Sep,-22.7480418,3.633202445,-29.8691186,-15.62696501,3.821377048e-10,5.732065573e-09,Nominal 95%; exploratory family of 15; Holm p-values also reported
+within_region_RF,QCN,personal_tutor,QCN:personal_tutor:Aug-Sep,-12.7548599,3.843368449,-20.28786206,-5.221857737,0.0009044823241,0.01175827021,Nominal 95%; exploratory family of 15; Holm p-values also reported
+within_region_RF,QCN,family,QCN:family:Aug-Sep,1.743616807,3.720888243,-5.54932415,9.036557764,0.6393539295,1,Nominal 95%; exploratory family of 15; Holm p-values also reported
+within_region_cross_outcome,QCN,commercial_minus_personal_tutor,QCN:commercial-personal_tutor,-9.993181908,5.141526979,-20.07057479,0.08421097146,0.05194112226,0.4674701004,Nominal 95%; exploratory family of 15; Holm p-values also reported
+within_region_cross_outcome,QCN,commercial_minus_family,QCN:commercial-family,-24.49165861,4.807014559,-33.91340715,-15.06991008,3.487721096e-07,4.882809534e-06,Nominal 95%; exploratory family of 15; Holm p-values also reported
+within_region_RF,TAP,commercial,TAP:commercial:Aug-Sep,-8.275645749,3.179066043,-14.50661519,-2.044676305,0.009236644609,0.09236644609,Nominal 95%; exploratory family of 15; Holm p-values also reported
+within_region_RF,TAP,personal_tutor,TAP:personal_tutor:Aug-Sep,-5.175793772,2.981106814,-11.01876313,0.6671755829,0.08252870721,0.6602296577,Nominal 95%; exploratory family of 15; Holm p-values also reported
+within_region_RF,TAP,family,TAP:family:Aug-Sep,-4.335394909,4.137114238,-12.44413882,3.773348998,0.2946721082,1,Nominal 95%; exploratory family of 15; Holm p-values also reported
+within_region_cross_outcome,TAP,commercial_minus_personal_tutor,TAP:commercial-personal_tutor,-3.099851978,3.88227564,-10.70911223,4.509408277,0.424602077,1,Nominal 95%; exploratory family of 15; Holm p-values also reported
+within_region_cross_outcome,TAP,commercial_minus_family,TAP:commercial-family,-3.94025084,4.351750257,-12.46968134,4.589179664,0.3652320788,1,Nominal 95%; exploratory family of 15; Holm p-values also reported
+cross_region_RF,QCN_minus_TAP,commercial,QCN-TAP:commercial,-14.47239605,4.827693125,-23.93467458,-5.010117529,0.002719475995,0.02991423594,Nominal 95%; exploratory family of 15; Holm p-values also reported
+cross_region_RF,QCN_minus_TAP,personal_tutor,QCN-TAP:personal_tutor,-7.579066124,4.863998239,-17.11250267,1.954370424,0.1191866212,0.8343063483,Nominal 95%; exploratory family of 15; Holm p-values also reported
+cross_region_RF,QCN_minus_TAP,family,QCN-TAP:family,6.079011716,5.564236115,-4.826891069,16.9849145,0.2746067775,1,Nominal 95%; exploratory family of 15; Holm p-values also reported
+cross_region_cross_outcome,QCN_minus_TAP,commercial_minus_personal_tutor,QCN-TAP:commercial-personal_tutor,-6.89332993,6.442620881,-19.52086686,5.734206997,0.2846384813,1,Nominal 95%; exploratory family of 15; Holm p-values also reported
+cross_region_cross_outcome,QCN_minus_TAP,commercial_minus_family,QCN-TAP:commercial-family,-20.55140777,6.484220791,-33.26048052,-7.84233502,0.001527282046,0.01832738455,Nominal 95%; exploratory family of 15; Holm p-values also reported

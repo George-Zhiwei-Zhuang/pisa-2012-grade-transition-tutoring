@@ -1,0 +1,792 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-05T13:31:46.654536</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648 
+L 1152 648 
+L 1152 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 120.96 296.337479 
+L 578.603836 296.337479 
+L 578.603836 116.64 
+L 120.96 116.64 
+z
+" style="fill: #f8fafc"/>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 120.96 178.460124 
+L 578.603836 178.460124 
+" clip-path="url(#p055b1d053e)" style="fill: none; stroke: #dee4e9; stroke-width: 0.8"/>
+   </g>
+   <g id="LineCollection_2">
+    <path d="M 120.96 230.85006 
+L 578.603836 230.85006 
+" clip-path="url(#p055b1d053e)" style="fill: none; stroke: #dee4e9; stroke-width: 0.8"/>
+   </g>
+   <g id="LineCollection_3">
+    <path d="M 120.96 283.239995 
+L 578.603836 283.239995 
+" clip-path="url(#p055b1d053e)" style="fill: none; stroke: #dee4e9; stroke-width: 0.8"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="120.96" y="308.935916" transform="rotate(-0 120.96 308.935916)">Mar</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="198.484366" y="308.935916" transform="rotate(-0 198.484366 308.935916)">Apr</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="273.507945" y="308.935916" transform="rotate(-0 273.507945 308.935916)">May</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="351.032311" y="308.935916" transform="rotate(-0 351.032311 308.935916)">Jun</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="426.05589" y="308.935916" transform="rotate(-0 426.05589 308.935916)">Jul</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="503.580256" y="308.935916" transform="rotate(-0 503.580256 308.935916)">Aug</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536575" x="112.96" y="182.449304" transform="rotate(-0 112.96 182.449304)">Early route</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536575" x="112.96" y="234.839239" transform="rotate(-0 112.96 234.839239)">Exam</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536575" x="112.96" y="287.229175" transform="rotate(-0 112.96 287.229175)">Main allocation</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_10">
+    <path d="M 306.018163 178.460124 
+L 311.019735 178.460124 
+" clip-path="url(#p055b1d053e)" style="fill: none; stroke: #214e6f; stroke-width: 3.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(280.824355 153.917074)">14–16 May</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(289.346137 165.338843)">choices</text>
+   </g>
+   <g id="line2d_11">
+    <path d="M 453.564536 178.460124 
+L 453.564536 178.460124 
+" clip-path="url(#p055b1d053e)" style="fill: none; stroke: #214e6f; stroke-width: 3.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(439.300474 153.917074)">12 Jul</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(415.126474 165.338843)">final admission</text>
+   </g>
+   <g id="line2d_12">
+    <path d="M 393.545673 230.85006 
+L 396.046459 230.85006 
+" clip-path="url(#p055b1d053e)" style="fill: none; stroke: #214e6f; stroke-width: 3.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(369.676972 206.30701)">18–19 Jun</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(361.545659 217.728778)">unified exam</text>
+   </g>
+   <g id="line2d_13">
+    <path d="M 458.566108 283.239995 
+L 478.572396 283.239995 
+" clip-path="url(#p055b1d053e)" style="fill: none; stroke: #214e6f; stroke-width: 3.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(445.26544 258.696945)">14–22 Jul</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(438.077627 270.118714)">main routes</text>
+   </g>
+   <g id="text_14">
+    <text style="font-style: italic; font-size: 10.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #657580" x="126.451726" y="135.248239" transform="rotate(-0 126.451726 135.248239)">Admission cycle before the spring 2012 survey</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 600; font-size: 14.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #214e6f" x="120.96" y="108.64" transform="rotate(-0 120.96 108.64)">Shanghai</text>
+   </g>
+   <g id="line2d_14">
+    <path d="M 308.518949 178.460124 
+" clip-path="url(#p055b1d053e)" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m7b537d673b" d="M 0 3.5 
+C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
+C 3.131218 1.81853 3.5 0.928211 3.5 0 
+C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
+C 1.81853 -3.131218 0.928211 -3.5 0 -3.5 
+C -0.928211 -3.5 -1.81853 -3.131218 -2.474874 -2.474874 
+C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0 
+C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874 
+C -1.81853 3.131218 -0.928211 3.5 0 3.5 
+z
+" style="stroke: #214e6f; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p055b1d053e)">
+     <use xlink:href="#m7b537d673b" x="308.518949" y="178.460124" style="fill: #ffffff; stroke: #214e6f; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_15">
+    <path d="M 453.564536 178.460124 
+" clip-path="url(#p055b1d053e)" style="fill: none; stroke: #ff7f0e; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p055b1d053e)">
+     <use xlink:href="#m7b537d673b" x="453.564536" y="178.460124" style="fill: #ffffff; stroke: #214e6f; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_16">
+    <path d="M 394.796066 230.85006 
+" clip-path="url(#p055b1d053e)" style="fill: none; stroke: #2ca02c; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p055b1d053e)">
+     <use xlink:href="#m7b537d673b" x="394.796066" y="230.85006" style="fill: #ffffff; stroke: #214e6f; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_17">
+    <path d="M 468.569252 283.239995 
+" clip-path="url(#p055b1d053e)" style="fill: none; stroke: #d62728; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p055b1d053e)">
+     <use xlink:href="#m7b537d673b" x="468.569252" y="283.239995" style="fill: #ffffff; stroke: #214e6f; stroke-width: 1.5"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_3">
+    <path d="M 665.556164 296.337479 
+L 1123.2 296.337479 
+L 1123.2 116.64 
+L 665.556164 116.64 
+z
+" style="fill: #f8fafc"/>
+   </g>
+   <g id="LineCollection_4">
+    <path d="M 665.556164 178.460124 
+L 1123.2 178.460124 
+" clip-path="url(#pe49249abc1)" style="fill: none; stroke: #dee4e9; stroke-width: 0.8"/>
+   </g>
+   <g id="LineCollection_5">
+    <path d="M 665.556164 230.85006 
+L 1123.2 230.85006 
+" clip-path="url(#pe49249abc1)" style="fill: none; stroke: #dee4e9; stroke-width: 0.8"/>
+   </g>
+   <g id="LineCollection_6">
+    <path d="M 665.556164 283.239995 
+L 1123.2 283.239995 
+" clip-path="url(#pe49249abc1)" style="fill: none; stroke: #dee4e9; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 773.089962 296.337479 
+L 773.089962 116.64 
+" clip-path="url(#pe49249abc1)" style="fill: none; stroke-dasharray: 3.75,3.75; stroke-dashoffset: 0; stroke: #44876c; stroke-width: 1.25"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_7">
+     <g id="line2d_19"/>
+     <g id="text_16">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="665.556164" y="308.935916" transform="rotate(-0 665.556164 308.935916)">Mar</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_20"/>
+     <g id="text_17">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="743.08053" y="308.935916" transform="rotate(-0 743.08053 308.935916)">Apr</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_21"/>
+     <g id="text_18">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="818.10411" y="308.935916" transform="rotate(-0 818.10411 308.935916)">May</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_22"/>
+     <g id="text_19">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="895.628475" y="308.935916" transform="rotate(-0 895.628475 308.935916)">Jun</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_23"/>
+     <g id="text_20">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="970.652055" y="308.935916" transform="rotate(-0 970.652055 308.935916)">Jul</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_24"/>
+     <g id="text_21">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="1048.17642" y="308.935916" transform="rotate(-0 1048.17642 308.935916)">Aug</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_4">
+     <g id="line2d_25"/>
+     <g id="text_22">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536575" x="657.556164" y="182.449304" transform="rotate(-0 657.556164 182.449304)">Early route</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_26"/>
+     <g id="text_23">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536575" x="657.556164" y="234.839239" transform="rotate(-0 657.556164 234.839239)">Exam</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_27"/>
+     <g id="text_24">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536575" x="657.556164" y="287.229175" transform="rotate(-0 657.556164 287.229175)">Main allocation</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_28">
+    <path d="M 848.113541 178.460124 
+L 853.115113 178.460124 
+" clip-path="url(#pe49249abc1)" style="fill: none; stroke: #214e6f; stroke-width: 3.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(822.919734 153.917074)">13–15 May</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(831.441515 165.338843)">choices</text>
+   </g>
+   <g id="line2d_29">
+    <path d="M 993.159129 178.460124 
+L 995.659915 178.460124 
+" clip-path="url(#pe49249abc1)" style="fill: none; stroke: #214e6f; stroke-width: 3.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(971.105709 153.917074)">10–11 Jul</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(955.971459 165.338843)">final admission</text>
+   </g>
+   <g id="line2d_30">
+    <path d="M 933.140265 230.85006 
+L 935.641051 230.85006 
+" clip-path="url(#pe49249abc1)" style="fill: none; stroke: #214e6f; stroke-width: 3.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(909.271564 206.30701)">16–17 Jun</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(901.140252 217.728778)">unified exam</text>
+   </g>
+   <g id="line2d_31">
+    <path d="M 1008.163845 283.239995 
+L 1018.166989 283.239995 
+" clip-path="url(#pe49249abc1)" style="fill: none; stroke: #214e6f; stroke-width: 3.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(989.861604 258.696945)">16–20 Jul</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(960.047323 270.118714)">ordinary preferences</text>
+   </g>
+   <g id="text_29">
+    <text style="font-weight: 600; font-size: 10.3px; font-family: 'DejaVu Sans'; fill: #246447" transform="translate(781.089962 125.045409)">13 Apr PISA</text>
+    <text style="font-weight: 600; font-size: 10.3px; font-family: 'DejaVu Sans'; fill: #246447" transform="translate(781.089962 136.970475)">main paper assessment</text>
+   </g>
+   <g id="text_30">
+    <text style="font-weight: 600; font-size: 14.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #214e6f" x="665.556164" y="108.64" transform="rotate(-0 665.556164 108.64)">Shanghai</text>
+   </g>
+   <g id="line2d_32">
+    <path d="M 850.614327 178.460124 
+" clip-path="url(#pe49249abc1)" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#pe49249abc1)">
+     <use xlink:href="#m7b537d673b" x="850.614327" y="178.460124" style="fill: #ffffff; stroke: #214e6f; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_33">
+    <path d="M 994.409522 178.460124 
+" clip-path="url(#pe49249abc1)" style="fill: none; stroke: #ff7f0e; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#pe49249abc1)">
+     <use xlink:href="#m7b537d673b" x="994.409522" y="178.460124" style="fill: #ffffff; stroke: #214e6f; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_34">
+    <path d="M 934.390658 230.85006 
+" clip-path="url(#pe49249abc1)" style="fill: none; stroke: #2ca02c; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#pe49249abc1)">
+     <use xlink:href="#m7b537d673b" x="934.390658" y="230.85006" style="fill: #ffffff; stroke: #214e6f; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_35">
+    <path d="M 1013.165417 283.239995 
+" clip-path="url(#pe49249abc1)" style="fill: none; stroke: #d62728; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#pe49249abc1)">
+     <use xlink:href="#m7b537d673b" x="1013.165417" y="283.239995" style="fill: #ffffff; stroke: #214e6f; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_36">
+    <defs>
+     <path id="m3bdf3009e8" d="M -0 4.949747 
+L 4.949747 0 
+L 0 -4.949747 
+L -4.949747 -0 
+z
+" style="stroke: #287858; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#pe49249abc1)">
+     <use xlink:href="#m3bdf3009e8" x="773.089962" y="127.641886" style="fill: #287858; stroke: #287858; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_4">
+    <path d="M 120.96 544.32 
+L 578.603836 544.32 
+L 578.603836 364.622521 
+L 120.96 364.622521 
+z
+" style="fill: #f8fafc"/>
+   </g>
+   <g id="LineCollection_7">
+    <path d="M 120.96 426.442645 
+L 578.603836 426.442645 
+" clip-path="url(#p3b2a6fe307)" style="fill: none; stroke: #dee4e9; stroke-width: 0.8"/>
+   </g>
+   <g id="LineCollection_8">
+    <path d="M 120.96 478.832581 
+L 578.603836 478.832581 
+" clip-path="url(#p3b2a6fe307)" style="fill: none; stroke: #dee4e9; stroke-width: 0.8"/>
+   </g>
+   <g id="LineCollection_9">
+    <path d="M 120.96 531.222516 
+L 578.603836 531.222516 
+" clip-path="url(#p3b2a6fe307)" style="fill: none; stroke: #dee4e9; stroke-width: 0.8"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_13">
+     <g id="line2d_37"/>
+     <g id="text_31">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="120.96" y="556.918437" transform="rotate(-0 120.96 556.918437)">Mar</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_38"/>
+     <g id="text_32">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="198.484366" y="556.918437" transform="rotate(-0 198.484366 556.918437)">Apr</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_39"/>
+     <g id="text_33">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="273.507945" y="556.918437" transform="rotate(-0 273.507945 556.918437)">May</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_40"/>
+     <g id="text_34">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="351.032311" y="556.918437" transform="rotate(-0 351.032311 556.918437)">Jun</text>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_41"/>
+     <g id="text_35">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="426.05589" y="556.918437" transform="rotate(-0 426.05589 556.918437)">Jul</text>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_42"/>
+     <g id="text_36">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="503.580256" y="556.918437" transform="rotate(-0 503.580256 556.918437)">Aug</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_7">
+     <g id="line2d_43"/>
+     <g id="text_37">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536575" x="112.96" y="430.431825" transform="rotate(-0 112.96 430.431825)">Early route</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_44"/>
+     <g id="text_38">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536575" x="112.96" y="482.82176" transform="rotate(-0 112.96 482.82176)">Exam</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_45"/>
+     <g id="text_39">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536575" x="112.96" y="535.211696" transform="rotate(-0 112.96 535.211696)">Main allocation</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_46">
+    <path d="M 215.989868 426.442645 
+L 223.492225 426.442645 
+" clip-path="url(#p3b2a6fe307)" style="fill: none; stroke: #a55725; stroke-width: 3.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(146.514609 401.899595)">8 Apr offers; 11 Apr check-in</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(163.134234 413.321364)">Yilan: exam-free route</text>
+   </g>
+   <g id="line2d_47">
+    <path d="M 323.523665 478.832581 
+L 326.024451 478.832581 
+" clip-path="url(#p3b2a6fe307)" style="fill: none; stroke: #a55725; stroke-width: 3.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(297.079464 454.289531)">21–22 May</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(303.102245 465.711299)">first BCT</text>
+   </g>
+   <g id="line2d_48">
+    <path d="M 446.062178 478.832581 
+L 448.562964 478.832581 
+" clip-path="url(#p3b2a6fe307)" style="fill: none; stroke: #a55725; stroke-width: 3.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(427.253634 454.289531)">9–10 Jul</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(417.416212 465.711299)">second BCT</text>
+   </g>
+   <g id="line2d_49">
+    <path d="M 523.586544 531.222516 
+L 523.586544 531.222516 
+" clip-path="url(#p3b2a6fe307)" style="fill: none; stroke: #a55725; stroke-width: 3.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(508.762278 506.679466)">9 Aug</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(486.001935 518.101235)">joint allocation</text>
+   </g>
+   <g id="text_44">
+    <text style="font-style: italic; font-size: 10.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #657580" x="126.451726" y="383.23076" transform="rotate(-0 126.451726 383.23076)">Admission cycle before the spring 2012 survey</text>
+   </g>
+   <g id="text_45">
+    <text style="font-weight: 600; font-size: 14.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a55725" x="120.96" y="356.622521" transform="rotate(-0 120.96 356.622521)">Taiwan</text>
+   </g>
+   <g id="line2d_50">
+    <path d="M 219.741046 426.442645 
+" clip-path="url(#p3b2a6fe307)" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="mccc2088653" d="M 0 3.5 
+C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
+C 3.131218 1.81853 3.5 0.928211 3.5 0 
+C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
+C 1.81853 -3.131218 0.928211 -3.5 0 -3.5 
+C -0.928211 -3.5 -1.81853 -3.131218 -2.474874 -2.474874 
+C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0 
+C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874 
+C -1.81853 3.131218 -0.928211 3.5 0 3.5 
+z
+" style="stroke: #a55725; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p3b2a6fe307)">
+     <use xlink:href="#mccc2088653" x="219.741046" y="426.442645" style="fill: #ffffff; stroke: #a55725; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_51">
+    <path d="M 324.774058 478.832581 
+" clip-path="url(#p3b2a6fe307)" style="fill: none; stroke: #ff7f0e; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="m61ff12525b" d="M 0 3.5 
+C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
+C 3.131218 1.81853 3.5 0.928211 3.5 0 
+C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
+C 1.81853 -3.131218 0.928211 -3.5 0 -3.5 
+C -0.928211 -3.5 -1.81853 -3.131218 -2.474874 -2.474874 
+C -3.131218 -1.81853 -3.5 -0.928211 -3.5 0 
+C -3.5 0.928211 -3.131218 1.81853 -2.474874 2.474874 
+C -1.81853 3.131218 -0.928211 3.5 0 3.5 
+z
+" style="stroke: #a55725; stroke-width: 1.5"/>
+    </defs>
+    <g clip-path="url(#p3b2a6fe307)">
+     <use xlink:href="#m61ff12525b" x="324.774058" y="478.832581" style="fill: #a55725; stroke: #a55725; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_52">
+    <path d="M 447.312571 478.832581 
+" clip-path="url(#p3b2a6fe307)" style="fill: none; stroke: #2ca02c; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p3b2a6fe307)">
+     <use xlink:href="#m61ff12525b" x="447.312571" y="478.832581" style="fill: #a55725; stroke: #a55725; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_53">
+    <path d="M 523.586544 531.222516 
+" clip-path="url(#p3b2a6fe307)" style="fill: none; stroke: #d62728; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p3b2a6fe307)">
+     <use xlink:href="#m61ff12525b" x="523.586544" y="531.222516" style="fill: #a55725; stroke: #a55725; stroke-width: 1.5"/>
+    </g>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_5">
+    <path d="M 665.556164 544.32 
+L 1123.2 544.32 
+L 1123.2 364.622521 
+L 665.556164 364.622521 
+z
+" style="fill: #f8fafc"/>
+   </g>
+   <g id="LineCollection_10">
+    <path d="M 665.556164 426.442645 
+L 1123.2 426.442645 
+" clip-path="url(#p190e5e94c2)" style="fill: none; stroke: #dee4e9; stroke-width: 0.8"/>
+   </g>
+   <g id="LineCollection_11">
+    <path d="M 665.556164 478.832581 
+L 1123.2 478.832581 
+" clip-path="url(#p190e5e94c2)" style="fill: none; stroke: #dee4e9; stroke-width: 0.8"/>
+   </g>
+   <g id="LineCollection_12">
+    <path d="M 665.556164 531.222516 
+L 1123.2 531.222516 
+" clip-path="url(#p190e5e94c2)" style="fill: none; stroke: #dee4e9; stroke-width: 0.8"/>
+   </g>
+   <g id="line2d_54">
+    <path d="M 710.570312 544.32 
+L 710.570312 364.622521 
+" clip-path="url(#p190e5e94c2)" style="fill: none; stroke-dasharray: 3.75,3.75; stroke-dashoffset: 0; stroke: #44876c; stroke-width: 1.25"/>
+   </g>
+   <g id="matplotlib.axis_7">
+    <g id="xtick_19">
+     <g id="line2d_55"/>
+     <g id="text_46">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="665.556164" y="556.918437" transform="rotate(-0 665.556164 556.918437)">Mar</text>
+     </g>
+    </g>
+    <g id="xtick_20">
+     <g id="line2d_56"/>
+     <g id="text_47">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="743.08053" y="556.918437" transform="rotate(-0 743.08053 556.918437)">Apr</text>
+     </g>
+    </g>
+    <g id="xtick_21">
+     <g id="line2d_57"/>
+     <g id="text_48">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="818.10411" y="556.918437" transform="rotate(-0 818.10411 556.918437)">May</text>
+     </g>
+    </g>
+    <g id="xtick_22">
+     <g id="line2d_58"/>
+     <g id="text_49">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="895.628475" y="556.918437" transform="rotate(-0 895.628475 556.918437)">Jun</text>
+     </g>
+    </g>
+    <g id="xtick_23">
+     <g id="line2d_59"/>
+     <g id="text_50">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="970.652055" y="556.918437" transform="rotate(-0 970.652055 556.918437)">Jul</text>
+     </g>
+    </g>
+    <g id="xtick_24">
+     <g id="line2d_60"/>
+     <g id="text_51">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="1048.17642" y="556.918437" transform="rotate(-0 1048.17642 556.918437)">Aug</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_8">
+    <g id="ytick_10">
+     <g id="line2d_61"/>
+     <g id="text_52">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536575" x="657.556164" y="430.431825" transform="rotate(-0 657.556164 430.431825)">Early route</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_62"/>
+     <g id="text_53">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536575" x="657.556164" y="482.82176" transform="rotate(-0 657.556164 482.82176)">Exam</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_63"/>
+     <g id="text_54">
+      <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #536575" x="657.556164" y="535.211696" transform="rotate(-0 657.556164 535.211696)">Main allocation</text>
+     </g>
+    </g>
+   </g>
+   <g id="line2d_64">
+    <path d="M 783.093106 426.442645 
+L 783.093106 426.442645 
+" clip-path="url(#p190e5e94c2)" style="fill: none; stroke: #a55725; stroke-width: 3.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(706.621793 401.899595)">17 Apr offers; 18 Apr check-in</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(724.846325 413.321364)">Ji-Bei: exam-free offers</text>
+   </g>
+   <g id="line2d_65">
+    <path d="M 915.634763 478.832581 
+L 918.135549 478.832581 
+" clip-path="url(#p190e5e94c2)" style="fill: none; stroke: #a55725; stroke-width: 3.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(895.010937 454.289531)">9–10 Jun</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(890.079875 465.711299)">single BCT</text>
+   </g>
+   <g id="line2d_66">
+    <path d="M 1065.681922 531.222516 
+L 1065.681922 531.222516 
+" clip-path="url(#p190e5e94c2)" style="fill: none; stroke: #a55725; stroke-width: 3.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(1050.857657 506.679466)">8 Aug</text>
+    <text style="font-size: 10.2px; font-family: 'DejaVu Sans'; fill: #243746" transform="translate(1008.79461 518.101235)">allocation (Kaohsiung)</text>
+   </g>
+   <g id="text_58">
+    <text style="font-weight: 600; font-size: 10.3px; font-family: 'DejaVu Sans'; fill: #246447" transform="translate(718.570312 373.02793)">19 Mar start · PISA</text>
+    <text style="font-weight: 600; font-size: 10.3px; font-family: 'DejaVu Sans'; fill: #246447" transform="translate(718.570312 384.952996)">one month; end unverified</text>
+   </g>
+   <g id="text_59">
+    <text style="font-weight: 600; font-size: 14.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a55725" x="665.556164" y="356.622521" transform="rotate(-0 665.556164 356.622521)">Taiwan</text>
+   </g>
+   <g id="line2d_67">
+    <path d="M 783.093106 426.442645 
+" clip-path="url(#p190e5e94c2)" style="fill: none; stroke: #1f77b4; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p190e5e94c2)">
+     <use xlink:href="#mccc2088653" x="783.093106" y="426.442645" style="fill: #ffffff; stroke: #a55725; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_68">
+    <path d="M 916.885156 478.832581 
+" clip-path="url(#p190e5e94c2)" style="fill: none; stroke: #ff7f0e; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p190e5e94c2)">
+     <use xlink:href="#m61ff12525b" x="916.885156" y="478.832581" style="fill: #a55725; stroke: #a55725; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_69">
+    <path d="M 1065.681922 531.222516 
+" clip-path="url(#p190e5e94c2)" style="fill: none; stroke: #2ca02c; stroke-width: 1.5; stroke-linecap: square"/>
+    <g clip-path="url(#p190e5e94c2)">
+     <use xlink:href="#m61ff12525b" x="1065.681922" y="531.222516" style="fill: #a55725; stroke: #a55725; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="line2d_70">
+    <g clip-path="url(#p190e5e94c2)">
+     <use xlink:href="#m3bdf3009e8" x="710.570312" y="375.624407" style="fill: #287858; stroke: #287858; stroke-linejoin: miter"/>
+    </g>
+   </g>
+  </g>
+  <g id="text_60">
+   <text style="font-weight: 700; font-size: 23px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132e43" x="51.84" y="27.216" transform="rotate(-0 51.84 27.216)">School transition and the timing of tutoring demand</text>
+  </g>
+  <g id="text_61">
+   <text style="font-size: 12.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #51606d" x="51.84" y="53.784" transform="rotate(-0 51.84 53.784)">PISA 2012 · August versus September 1996 births · institutional context, not a causal policy comparison</text>
+  </g>
+  <g id="text_62">
+   <text style="font-weight: 700; font-size: 16.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #253847" x="120.96" y="92.016" transform="rotate(-0 120.96 92.016)">2011 intake  |  usual grade 10 at PISA</text>
+  </g>
+  <g id="text_63">
+   <text style="font-weight: 700; font-size: 16.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #253847" x="665.856" y="92.016" transform="rotate(-0 665.856 92.016)">2012 intake  |  usual grade 9 at PISA</text>
+  </g>
+  <g id="text_64">
+   <text style="font-weight: 600; font-size: 12.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #253847" x="51.84" y="583.2" transform="rotate(-0 51.84 583.2)">Read the dates as context: both regions span a completed intake and a forthcoming intake.</text>
+  </g>
+  <g id="text_65">
+   <text style="font-size: 10.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4c5c68" x="51.84" y="605.232" transform="rotate(-0 51.84 605.232)">Taiwan early dates are regional examples. Shanghai early offers still required valid exam results. Quotas and eventual admissions are not route shares in the PISA sample.</text>
+  </g>
+  <g id="text_66">
+   <text style="font-size: 10.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #4c5c68" x="51.84" y="624.672" transform="rotate(-0 51.84 624.672)">Selected milestones only; registration and provisional-offer dates, populations, source URLs and remaining gaps: supplement/docs/institutional_timing_notes.md and institutional_sources.md.</text>
+  </g>
+  <g id="legend_1">
+   <g id="line2d_71">
+    <defs>
+     <path id="m6d253ab4dd" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #465a6a; stroke-width: 1.5"/>
+    </defs>
+    <g>
+     <use xlink:href="#m6d253ab4dd" x="408.737813" y="325.851375" style="fill: #ffffff; stroke: #465a6a; stroke-width: 1.5"/>
+    </g>
+   </g>
+   <g id="text_67">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="426.737813" y="329.351375" transform="rotate(-0 426.737813 329.351375)">Official schedule</text>
+   </g>
+   <g id="line2d_72">
+    <defs>
+     <path id="med1752444b" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+" style="stroke: #465a6a"/>
+    </defs>
+    <g>
+     <use xlink:href="#med1752444b" x="539.605" y="325.851375" style="fill: #465a6a; stroke: #465a6a"/>
+    </g>
+   </g>
+   <g id="text_68">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="557.605" y="329.351375" transform="rotate(-0 557.605 329.351375)">Reported completed event</text>
+   </g>
+   <g id="line2d_73">
+    <defs>
+     <path id="mcd522f9572" d="M -0 4.242641 
+L 4.242641 0 
+L 0 -4.242641 
+L -4.242641 -0 
+z
+" style="stroke: #287858; stroke-linejoin: miter"/>
+    </defs>
+    <g>
+     <use xlink:href="#mcd522f9572" x="721.155" y="325.851375" style="fill: #287858; stroke: #287858; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="text_69">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start" x="739.155" y="329.351375" transform="rotate(-0 739.155 329.351375)">Reported PISA timing</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p055b1d053e">
+   <rect x="120.96" y="116.64" width="457.643836" height="179.697479"/>
+  </clipPath>
+  <clipPath id="pe49249abc1">
+   <rect x="665.556164" y="116.64" width="457.643836" height="179.697479"/>
+  </clipPath>
+  <clipPath id="p3b2a6fe307">
+   <rect x="120.96" y="364.622521" width="457.643836" height="179.697479"/>
+  </clipPath>
+  <clipPath id="p190e5e94c2">
+   <rect x="665.556164" y="364.622521" width="457.643836" height="179.697479"/>
+  </clipPath>
+ </defs>
+</svg>

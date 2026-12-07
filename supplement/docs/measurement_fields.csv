@@ -1,0 +1,13 @@
+field,fixed_width_columns_1based,meaning,analysis_rule,source_ids,source_locator
+CNT; SCHOOLID; STIDSTD,CNT1–3; SCHOOLID25–31; STIDSTD32–36,Joint student identifier,Retain raw strings and leading zeros; demand nonmissing jointly unique keys before1:1 merge,spss; technical_report,Technical Report399–400
+ST03Q01,41–42,Birth month,1..12; primary comparison8vs9; no exact public birth day,spss; codebook,SPSS read-in
+ST03Q02,43–46,Birth year,Restrict1996,spss; codebook,SPSS read-in
+ST01Q01,37–38,Actual grade at survey,Use7..12 only to define grade>=10 first stage; do not filter main balance or reduced-form cohort on grade,spss; form_a,SPSS read-in; Form A Q1
+QUESTID,515,Student questionnaire form,1=A;2=B;3=C;5=UH;9=missing; ST57 eligible only1/3,spss; codebook; form_a; form_b; form_c; form_uh,Codebook198; SPSS7967–7972
+ST57Q03,208–211,"Weekly study with personal tutor, paid or unpaid",A/C only; numeric nonnegative excluding9997/9998/9999/blanks; participation>0,spss; codebook; form_a; form_c,Form A Q43c p33; C Q30c p20; SPSS6140–6143
+ST57Q04,212–215,Weekly commercial-company classes paid for by parents,A/C only; numeric nonnegative excluding9997/9998/9999/blanks; participation>0,spss; codebook; form_a; form_c,Form A Q43d p33; C Q30d p20; SPSS6144–6147
+ST57Q05,216–219,Weekly study with parent or other family member,A/C only; numeric nonnegative excluding9997/9998/9999/blanks; participation>0,spss; codebook; form_a; form_c,Form A Q43e p33; C Q30e p20; SPSS6148–6151
+HISCED,721,Highest reported education of either parent,"Valid0..6; tertiary=5/6; nontertiary=0..4;7/8/9/blanks missing, never recode missing as0",spss; codebook; technical_report,SPSS8035–8045 and8568; Technical Report307
+ST04Q01,47,Student sex,1=female;2=male;7/8/9/blanks missing; female share denominator valid1/2 only,spss; form_a,Form A Q4 p5
+ESCS,650–657,Survey-time economic/social/cultural background index,Mask9997/9998/9999/blanks; use published2012 variable unchanged; not strictly pretreatment and not substitute for HISCED,spss; technical_report,SPSS8024–8027; Technical Report351–352
+W_FSTUWT; W_FSTR1..W_FSTR80,See SPSS layout,Final student weight and80 replicate weights,Use all81 weight columns; Fay parameter.5; variance=sum squared replicate deviations/20; recompute both means and any contrast in each replicate,spss; technical_report,Technical Report139–140 equation8.7

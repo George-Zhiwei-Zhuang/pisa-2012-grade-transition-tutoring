@@ -1,0 +1,3 @@
+system,sample,rf_min_pp,rf_max_pp,missing_aug_n,missing_sep_n,scope,interval_type
+QCN,all_eligible_AC,-23.03705069,-21.58185792,2,3,Observed eligible A/C students only; not school-frame exclusion,"Identified set, not a 95% confidence interval"
+TAP,all_eligible_AC,-11.99393359,-5.354180549,6,14,Observed eligible A/C students only; not school-frame exclusion,"Identified set, not a 95% confidence interval"

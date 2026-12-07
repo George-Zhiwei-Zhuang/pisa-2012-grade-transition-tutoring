@@ -1,0 +1,3 @@
+system,sample,variable,unit,aug_n,sep_n,aug_mean,sep_mean,estimate,se,ci_low,ci_high,p_nominal,aug_se,aug_ci_low,aug_ci_high,aug_p_nominal,sep_se,sep_ci_low,sep_ci_high,sep_p_nominal
+QCN,all_eligible_AC,common_retained,percentage_points,344,327,98.79834703,98.25594791,0.5423991269,0.8935699583,-1.208997991,2.293796245,0.5438493063,0.5565281826,97.7075518,99.88914227,0,0.7063832628,96.87143671,99.6404591,0
+TAP,all_eligible_AC,common_retained,percentage_points,334,324,96.01099579,93.13325115,2.877744646,1.806058492,-0.6621299973,6.41761929,0.11107408,1.216215667,93.62721309,98.3947785,0,1.28225878,90.62002394,95.64647836,0

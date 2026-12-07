@@ -1,0 +1,29 @@
+{
+  "method": "Weighted least squares with August dummy and six-parameter block-diagonal contrast matrix; no import of production estimators",
+  "checks_passed": 263,
+  "common_sample_counts": [
+    {
+      "system": "QCN",
+      "aug_n": 340,
+      "sep_n": 321
+    },
+    {
+      "system": "TAP",
+      "aug_n": 319,
+      "sep_n": 303
+    }
+  ],
+  "independent_region_SE_pp": [
+    4.8276931254329,
+    4.8639982386800495,
+    5.564236114584736
+  ],
+  "incorrectly_aligned_region_replicates_SE_pp_for_diagnostic_only": [
+    4.4756718991834985,
+    4.633531606732984,
+    5.937755248996449
+  ],
+  "missing_parent_group_warning": "QCN has only 3/1 eligible A/C students by month; TAP 0/5. Zero or tiny cells do not support credible inference. A mechanical zero BRR variance in a constant tiny cell is not evidence of certainty.",
+  "response_N_logic": "Latest source counts valid commercial answers directly, independently of grade. Current focal A/C sample has no grade missingness.",
+  "scope": "Numerical and preservation audit only; does not validate causal exclusion restriction, institutional randomization, or missing-school selection."
+}

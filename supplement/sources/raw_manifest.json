@@ -1,0 +1,27 @@
+{
+  "cycle": "PISA 2012",
+  "access_date": "2026-12-05",
+  "student_member": "INT_STU12_DEC03.txt",
+  "sources": {
+    "students": {
+      "filename": "INT_STU12_DEC03.zip",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2012-datasets/main-survey/data-sets-in-txt-format/INT_STU12_DEC03.zip",
+      "bytes": 232840934,
+      "sha256": "d8144e4585dd5f78632168dbcf65b5e10b7cf5006b7625ecb06445653d567bd9"
+    },
+    "layout": {
+      "filename": "PISA2012_SAS_student.sas",
+      "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2012-datasets/main-survey/sas-and-spss-control-files/PISA2012_SAS_student.sas",
+      "bytes": 417998,
+      "sha256": "5398869a95d69eac9e80c7d5d0ff32d4aa00488094211d8552f82df3e7c74e5f"
+    }
+  },
+  "supplement_layout": {
+    "filename": "PISA2012_SPSS_student.txt",
+    "url": "https://www.oecd.org/content/dam/oecd/en/data/datasets/pisa/pisa-2012-datasets/main-survey/sas-and-spss-control-files/SPSS%20syntax%20to%20read%20in%20student%20questionnaire%20data%20file.txt",
+    "sha256": "50893d9daa291b24b67e2d9a940885ba10e541e8767e13206403d8ea453ec07f",
+    "bytes": 329535
+  },
+  "retrieval_date": "2026-12-05",
+  "original_source_manifest_access_date": "2026-11-26"
+}

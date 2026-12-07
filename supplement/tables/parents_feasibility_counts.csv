@@ -1,0 +1,13 @@
+system,parent_group,month,eligible_AC_n,commercial_valid_n,grade_valid_n,commercial_grade_valid_n
+QCN,tertiary_yes,8,150,150,150,150
+QCN,tertiary_yes,9,149,149,149,149
+QCN,tertiary_no,8,191,190,191,190
+QCN,tertiary_no,9,177,175,177,175
+QCN,hisced_missing,8,3,2,3,2
+QCN,hisced_missing,9,1,0,1,0
+TAP,tertiary_yes,8,170,166,170,166
+TAP,tertiary_yes,9,170,158,170,158
+TAP,tertiary_no,8,164,162,164,162
+TAP,tertiary_no,9,149,148,149,148
+TAP,hisced_missing,8,0,0,0,0
+TAP,hisced_missing,9,5,4,5,4

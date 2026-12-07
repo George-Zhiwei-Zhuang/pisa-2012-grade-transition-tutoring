@@ -1,0 +1,7 @@
+system,parent_group,min_month_joint_valid_n,minimum_cell_n_required,fs_lower_ci_required_pp,fs_lower_ci_pp,count_gate_pass,first_stage_gate_pass,group_gate_pass,action
+QCN,tertiary_yes,149,50,20,56.71182465,True,True,True,Feasibility only; no tutoring heterogeneity estimates in this release
+QCN,tertiary_no,175,50,20,53.15349713,True,True,True,Feasibility only; no tutoring heterogeneity estimates in this release
+QCN,hisced_missing,0,50,20,,False,False,False,Feasibility only; no tutoring heterogeneity estimates in this release
+TAP,tertiary_yes,158,50,20,77.64356758,True,True,True,Feasibility only; no tutoring heterogeneity estimates in this release
+TAP,tertiary_no,148,50,20,84.18533191,True,True,True,Feasibility only; no tutoring heterogeneity estimates in this release
+TAP,hisced_missing,0,50,20,,False,False,False,Feasibility only; no tutoring heterogeneity estimates in this release
